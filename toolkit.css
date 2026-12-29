@@ -1,0 +1,70 @@
+/* One editorial toolkit, consistent with the portfolio's two themes. */
+.toolkit-unified .toolkit-grid{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  align-items:stretch;
+  gap:20px;
+}
+.toolkit-unified .tool-group{
+  padding:24px 22px 26px;
+}
+.toolkit-unified .tool-group h3{
+  font-size:clamp(29px,2.5vw,37px);
+  line-height:1.04;
+}
+.toolkit-unified .tool-group p{
+  font-size:14px;
+  max-width:none;
+  margin-bottom:20px;
+}
+.toolkit-unified .tool-list{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:8px;
+  align-items:stretch;
+  margin-top:0;
+}
+.toolkit-unified .tool-list li{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  padding:8px;
+  min-height:50px;
+  max-width:none;
+  border-radius:6px;
+  font-size:12.5px;
+  line-height:1.35;
+  font-weight:600;
+  overflow-wrap:normal;
+  min-width:0;
+}
+.toolkit-unified .software-logo{
+  flex:0 0 29px;
+  width:29px;
+  height:29px;
+  display:grid;
+  place-items:center;
+  background:#fff;
+  border:1px solid #e7e6e6;
+  border-radius:6px;
+  padding:4px;
+}
+.toolkit-unified .software-logo[hidden]{display:none}
+.toolkit-unified .software-logo img{
+  width:100%;
+  height:100%;
+  max-width:21px;
+  max-height:21px;
+  object-fit:contain;
+}
+.toolkit-unified .tool-name{min-width:0;overflow-wrap:anywhere}
+@media(max-width:1060px){
+  .toolkit-unified .toolkit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:640px){
+  .toolkit-unified .toolkit-grid{grid-template-columns:1fr;gap:12px}
+  .toolkit-unified .tool-group{padding:20px 17px}
+  .toolkit-unified .tool-group p{margin-bottom:15px}
+}
+@media(max-width:350px){
+  .toolkit-unified .tool-list{grid-template-columns:1fr}
+}
