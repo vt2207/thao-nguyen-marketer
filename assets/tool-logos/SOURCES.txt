@@ -1,0 +1,12 @@
+Software and platform logos are trademarks of their respective owners. Used solely to identify tools in the portfolio.
+SVG marks from Iconify Logos (https://github.com/gilbarbara/logos), package @iconify-json/logos v1.2.21.
+Monochrome marks from Simple Icons v16.41.0 (https://simpleicons.org/).
+semrush.svg: https://www.semrush.com
+ahrefs.png: https://ahrefs.com/logo
+vtex.svg: https://vtex.com
+lazada.png: https://brandinside.asia/lazada-refresh-branding-shoppertainment/
+shopee.svg: https://shopee.com
+canva.png: https://webcatalog.io/apps/canva
+capcut.png: https://commons.wikimedia.org/wiki/File:Capcut-icon.svg
+
+looker-studio.png: https://www.itreview.jp/products/google-data-portal/profile
