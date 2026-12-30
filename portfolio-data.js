@@ -1,12 +1,11 @@
-// Latest saved public portfolio content (revision 45).
-// Modify the values below to update the published static pages.
+// Trissie Nguyen — editable local portfolio snapshot.
 window.PortfolioSnapshot = {
   "text": {
     "home:hero-last-name": "Nguyen",
     "home:hero-tagline": "Strategic thinking. Purposeful execution. Measurable impact.",
     "home:field-001": "A marketing and digital professional with 6+ years of international experience, bringing together commercial insight, creativity and cross-functional collaboration to drive business growth.",
-    "home:field-048": "MSc Digital Marketing \u00b7 CIM Level 6",
-    "home:field-098": "Former Est\u00e9e Lauder Manager",
+    "home:field-048": "MSc Digital Marketing · CIM Level 6",
+    "home:field-098": "Former Estée Lauder Manager",
     "home:approach-strategise-desc": "Set objectives, requirements, project roadmap, KPIs and priorities.",
     "home:degree-msc-title": "Master's in Digital Marketing",
     "home:field-029": "From strategy to execution - delivering digital transformation, integrated marketing and commercial growth across international markets.",
@@ -18,17 +17,18 @@ window.PortfolioSnapshot = {
     "beko:field-044": "+20%",
     "beko:field-013": "YoY [b]Organic traffic growth[/b]",
     "beko:field-012": "[b]Automated KPI dashboards[/b] developed",
-    "mac:field-006": "[b]Organic revenue[/b] generated during MAC\u2019s Super Brand Day campaign.",
+    "mac:field-006": "[b]Organic revenue[/b] generated during MAC’s Super Brand Day campaign.",
     "mac:field-008": "[b]Organic revenue[/b] growth driven by campaign and channel optimisation.",
     "mac:field-010": "[b]Organic traffic[/b] to e-commerce stores during peak campaign periods.",
     "amore:field-006": "[b]New social media followers[/b] for Mamonde within 12 months.",
-    "amore:field-008": "[b]Social media engagements[/b] generated during Laneige\u2019s Water Sleeping Mask relaunch campaign.",
+    "amore:field-008": "[b]Social media engagements[/b] generated during Laneige’s Water Sleeping Mask relaunch campaign.",
     "amore:field-010": "[b]Monthly e-commerce revenue[/b] generated for Mamonde.",
     "amore:field-028": "Product Awareness Content",
     "amore:field-029": "Mamonde - Influencer-Led Product Launch Campaign",
     "amore:field-030": "KOL & KOC Activation",
     "home:field-039": "",
-    "home:field-040": ""
+    "home:field-040": "",
+    "home:highlight-engagement-label": "Yearly Fanpage engagements"
   },
   "formats": {},
   "sections": {
